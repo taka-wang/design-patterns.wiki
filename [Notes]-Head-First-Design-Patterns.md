@@ -1,10 +1,14 @@
 # Principles
 
-- Encapsulate what varies.
-- Program to interface, not implementation.
-- Favor composition over inheritance.
+- Encapsulate what varies. [CH1]
+- Program to interface, not implementation. [CH1]
+- Favor composition over inheritance. [CH1]
 
 ***
+
+# Patterns
+
+- Strategy pattern [CH1]
 
 ## Chapter 1 Introduction to Design Patterns
 
