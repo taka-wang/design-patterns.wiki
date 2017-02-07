@@ -4,6 +4,9 @@
 - DRY (Don’t repeat yourself)
 - Least Knowledge
 - Programming to interfaces
+- Encapsulate what varies.
+- Program to interface, not implementation.
+- Favor composition over inheritance.
 
 ## References
 
