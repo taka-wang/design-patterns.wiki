@@ -1,3 +1,19 @@
+# Books
+
+- [Design Patterns: Elements of Reusable Object-Oriented Software, Erich Gamma et al.](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612/ref=sr_1_1?ie=UTF8&qid=1486463086&sr=8-1&keywords=design+patterns)
+- [Design Patterns Explained: A New Perspective on Object Oriented Design, 2nd Edition, Alan Shalloway et al.](https://www.amazon.com/Design-Patterns-Explained-Perspective-Oriented/dp/0321247140/ref=pd_sbs_14_8?_encoding=UTF8&pd_rd_i=0321247140&pd_rd_r=4ECJK8SFDB9Q8DB71VNY&pd_rd_w=NvveN&pd_rd_wg=SEFXj&psc=1&refRID=4ECJK8SFDB9Q8DB71VNY)
+- [Head First Design Patterns, Eric Freeman et al.](https://www.amazon.com/Head-First-Design-Patterns-Brain-Friendly-ebook/dp/B00AA36RZY/ref=sr_1_1?s=books&ie=UTF8&qid=1486463413&sr=1-1&keywords=head+first+design+patterns)
+- [Holub on Patterns: Learning Design Patterns by Looking at Code, Allen Holub](https://www.amazon.com/Holub-Patterns-Learning-Looking-Professionals/dp/159059388X/ref=sr_1_1?ie=UTF8&qid=1486463440&sr=8-1&keywords=Holub+on+Patterns)
+- [Pattern-Oriented Software Architecture Volume 1: A System of Patterns Volume 1 ](https://www.amazon.com/Pattern-Oriented-Software-Architecture-System-Patterns/dp/0471958697/ref=pd_sbs_14_9?_encoding=UTF8&pd_rd_i=0471958697&pd_rd_r=4ECJK8SFDB9Q8DB71VNY&pd_rd_w=NvveN&pd_rd_wg=SEFXj&psc=1&refRID=4ECJK8SFDB9Q8DB71VNY)
+- [Agile Principles, Patterns, and Practices in C#, Robert C. Martin et al.](https://www.amazon.com/Agile-Principles-Patterns-Practices-C/dp/0131857258/ref=pd_sbs_14_33?_encoding=UTF8&pd_rd_i=0131857258&pd_rd_r=4ECJK8SFDB9Q8DB71VNY&pd_rd_w=NvveN&pd_rd_wg=SEFXj&psc=1&refRID=4ECJK8SFDB9Q8DB71VNY)
+- [Game Programming Patterns, Robert Nystrom](https://www.amazon.com/Game-Programming-Patterns-Robert-Nystrom/dp/0990582906/ref=pd_sbs_14_24?_encoding=UTF8&pd_rd_i=0990582906&pd_rd_r=4ECJK8SFDB9Q8DB71VNY&pd_rd_w=NvveN&pd_rd_wg=SEFXj&psc=1&refRID=4ECJK8SFDB9Q8DB71VNY)
+- [The Object-Oriented Thought Process, Matt Weisfeld](https://www.amazon.com/Object-Oriented-Thought-Process-3rd/dp/0672330164/ref=pd_sbs_14_2?_encoding=UTF8&pd_rd_i=0672330164&pd_rd_r=JGCA9MN9M4JBDZFSEH2W&pd_rd_w=0zfhU&pd_rd_wg=zP66v&psc=1&refRID=JGCA9MN9M4JBDZFSEH2W)
+- [Adaptive Code via C#: Agile coding with design patterns and SOLID principles, Gary McLean Hall](https://www.amazon.com/Adaptive-Code-via-principles-Developer/dp/0735683204/ref=sr_1_1?ie=UTF8&qid=1486463489&sr=8-1&keywords=adaptive+c%23)
+
+***
+
+# Web
+
 - [[Design Pattern]資源總整理](http://steventtud.logdown.com/posts/2014/01/02/teddy-flow-design-pattern)
 - [UML 軟件工程組織](http://www.uml.org.cn/sjms/sjms.asp#9)
 - [圖說設計模式](http://design-patterns.readthedocs.io/zh_CN/latest/index.html#)
