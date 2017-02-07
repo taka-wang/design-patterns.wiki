@@ -1,4 +1,12 @@
-# Chapter 1 Introduction to Design Patterns
+# Principles
+
+- Encapsulate what varies.
+- Program to interface, not implementation.
+- Favor composition over inheritance.
+
+***
+
+## Chapter 1 Introduction to Design Patterns
 
 - Duck problem (塑膠鴨不應該有 Fly 的行為，用來提示 inheritance 有很多缺點)
 - **Principle**: [Encapsulate what varies] Identify the aspects of your application that vary and separate them from what stays the same.
