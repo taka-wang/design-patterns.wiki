@@ -1,6 +1,6 @@
 # Chapter 1 Introduction to Design Patterns
 
-- Duck problem (塑膠鴨的 Fly，提示 inheritance 有很多缺點)
+- Duck problem (塑膠鴨不應該有 Fly 的行為，用來提示 inheritance 有很多缺點)
 - **Principle**: [Encapsulate what varies] Identify the aspects of your application that vary and separate them from what stays the same.
 - **Principle**: Program to an interface, not an implementation. I.e., program to supertype.
 
@@ -39,6 +39,8 @@
 	```
 
 - **Principle**: Favor composition over inheritance (Has-A can be better than Is-A)
-- Design Pattern is a common language
+- Design Pattern is a common language (用來溝通的)
 
----
+***
+
+
