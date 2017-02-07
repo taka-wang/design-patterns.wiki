@@ -1,1 +1,2 @@
 - [Object-Oriented Principles](https://github.com/taka-wang/design-patterns/wiki/Object-Oriented-Principles)
+- [Head First Design Patterns Notes](https://github.com/taka-wang/design-patterns/wiki/%5BNotes%5D-Head-First-Design-Patterns)
