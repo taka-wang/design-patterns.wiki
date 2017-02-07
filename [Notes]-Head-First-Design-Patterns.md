@@ -10,6 +10,8 @@
 
 - Strategy pattern [CH1]
 
+***
+
 ## Chapter 1 Introduction to Design Patterns
 
 - Duck problem (塑膠鴨不應該有 Fly 的行為，用來提示 inheritance 有很多缺點)
