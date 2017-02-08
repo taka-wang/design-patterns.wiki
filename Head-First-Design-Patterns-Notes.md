@@ -69,9 +69,9 @@
   - Decorators have the same supertype as the objects they decorate.
   - You can use one or more decorators to wrap an object.
   - The decorator adds its own behavior either **before** and/or **after** delegating to the object it decorates to do the rest of the job.
-- 正式定義： The Decorator Pattern attaches additional responsibilities to an object dynamically. Decorators provide a flexible alternative to subclassing for extending functionality.
-  - Each decorator HAS-A (wraps) a component, which means the decorator has an instance variable that holds a reference to a component.
-  - Decorators implement the same interface or abstract class as the component they are going to decorate. 因為 decorator 要能取代 被裝飾者
+- 正式定義： The Decorator Pattern **attaches additional responsibilities to an object dynamically**. Decorators provide a flexible alternative to subclassing for extending functionality.
+  - Each decorator HAS-A (wraps) a component, which means the **decorator has an instance variable that holds a reference to a component**.
+  - Decorators implement the **same interface or abstract class** as the component they are going to decorate. 因為 decorator 要能取代 **被裝飾者**
   - Decorators can add new methods; however, new behavior is typically added by doing computation before or after an existing method in the component.
   - 通常利用 Factory pattern 與 Builder pattern
   - Decorators can result in many small objects in our design, and overuse can be complex.
