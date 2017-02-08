@@ -8,8 +8,8 @@
 - [Code Complete, 2nd.](https://www.amazon.com/Code-Complete-Practical-Handbook-Construction/dp/0735619670), Steve McConnell
 - [Agile Principles, Patterns, and Practices in C#](https://www.amazon.com/Agile-Principles-Patterns-Practices-C/dp/0131857258/ref=pd_sbs_14_33?_encoding=UTF8&pd_rd_i=0131857258&pd_rd_r=4ECJK8SFDB9Q8DB71VNY&pd_rd_w=NvveN&pd_rd_wg=SEFXj&psc=1&refRID=4ECJK8SFDB9Q8DB71VNY), Robert C. Martin et al.
 - [Adaptive Code via C#: Agile coding with design patterns and SOLID principles](https://www.amazon.com/Adaptive-Code-via-principles-Developer/dp/0735683204/ref=sr_1_1?ie=UTF8&qid=1486463489&sr=8-1&keywords=adaptive+c%23), Gary McLean Hall
-- [Game Programming Patterns, Robert Nystrom](https://www.amazon.com/Game-Programming-Patterns-Robert-Nystrom/dp/0990582906/ref=pd_sbs_14_24?_encoding=UTF8&pd_rd_i=0990582906&pd_rd_r=4ECJK8SFDB9Q8DB71VNY&pd_rd_w=NvveN&pd_rd_wg=SEFXj&psc=1&refRID=4ECJK8SFDB9Q8DB71VNY)
-- [The Object-Oriented Thought Process, Matt Weisfeld](https://www.amazon.com/Object-Oriented-Thought-Process-3rd/dp/0672330164/ref=pd_sbs_14_2?_encoding=UTF8&pd_rd_i=0672330164&pd_rd_r=JGCA9MN9M4JBDZFSEH2W&pd_rd_w=0zfhU&pd_rd_wg=zP66v&psc=1&refRID=JGCA9MN9M4JBDZFSEH2W)
+- [Game Programming Patterns](https://www.amazon.com/Game-Programming-Patterns-Robert-Nystrom/dp/0990582906/ref=pd_sbs_14_24?_encoding=UTF8&pd_rd_i=0990582906&pd_rd_r=4ECJK8SFDB9Q8DB71VNY&pd_rd_w=NvveN&pd_rd_wg=SEFXj&psc=1&refRID=4ECJK8SFDB9Q8DB71VNY), Robert Nystrom
+- [The Object-Oriented Thought Process](https://www.amazon.com/Object-Oriented-Thought-Process-3rd/dp/0672330164/ref=pd_sbs_14_2?_encoding=UTF8&pd_rd_i=0672330164&pd_rd_r=JGCA9MN9M4JBDZFSEH2W&pd_rd_w=0zfhU&pd_rd_wg=zP66v&psc=1&refRID=JGCA9MN9M4JBDZFSEH2W), Matt Weisfeld
 
 ***
 
