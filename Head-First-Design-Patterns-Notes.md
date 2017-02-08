@@ -3,6 +3,7 @@
 - Encapsulate what varies. [CH1]
 - Program to interface, not implementation. [CH1]
 - Favor composition over inheritance. [CH1]
+- Open-Closed Principle: Classes should be open for extension, but closed for modification. [CH3]
 
 ***
 
