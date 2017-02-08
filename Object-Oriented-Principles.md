@@ -20,4 +20,4 @@
 
 1. Rather than implement features you might need, you implement only the features you definitely need, but in a way that accommodates change.
 1. For example, an object's instance variables (member fields that aren't constants), _**should always be private**_.
-1. The only reasonable way to implement a useless method is to have it throw an exception, since it should never be called.
+1. The only reasonable way to implement a useless method is to have it **throw an exception**, since it should never be called.
