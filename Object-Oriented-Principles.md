@@ -7,6 +7,7 @@
 - Encapsulate what varies.
 - Program to interface, not implementation.
 - Favor composition over inheritance.
+- [OCP] Open for extension, but closed for modification.
 
 ## References
 
