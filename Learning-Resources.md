@@ -10,6 +10,7 @@
 - [Adaptive Code via C#: Agile coding with design patterns and SOLID principles](https://www.amazon.com/Adaptive-Code-via-principles-Developer/dp/0735683204/ref=sr_1_1?ie=UTF8&qid=1486463489&sr=8-1&keywords=adaptive+c%23), Gary McLean Hall
 - [Game Programming Patterns](https://www.amazon.com/Game-Programming-Patterns-Robert-Nystrom/dp/0990582906/ref=pd_sbs_14_24?_encoding=UTF8&pd_rd_i=0990582906&pd_rd_r=4ECJK8SFDB9Q8DB71VNY&pd_rd_w=NvveN&pd_rd_wg=SEFXj&psc=1&refRID=4ECJK8SFDB9Q8DB71VNY), Robert Nystrom
 - [The Object-Oriented Thought Process](https://www.amazon.com/Object-Oriented-Thought-Process-3rd/dp/0672330164/ref=pd_sbs_14_2?_encoding=UTF8&pd_rd_i=0672330164&pd_rd_r=JGCA9MN9M4JBDZFSEH2W&pd_rd_w=0zfhU&pd_rd_wg=zP66v&psc=1&refRID=JGCA9MN9M4JBDZFSEH2W), Matt Weisfeld
+- [Patterns in C, Adam Tornhill](https://leanpub.com/patternsinc)
 
 ***
 
@@ -28,3 +29,4 @@
 - [Object-Oriented Software Engineering](https://pl.cs.jhu.edu/oose/lectures/design-patterns.shtml)
 - [Go言語での構造體実裝パターン](http://blog.monochromegane.com/blog/2014/03/23/struct-implementaion-patterns-in-golang/)
 - [Cloud Design Patterns: Prescriptive Architecture Guidance for Cloud Applications](https://msdn.microsoft.com/en-us/library/dn568099.aspx)
+- [C Design Pattern](https://wirelessr.gitbooks.io/working-life/content/c_design_pattern.html)
