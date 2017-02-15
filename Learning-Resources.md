@@ -30,3 +30,4 @@
 - [Go言語での構造體実裝パターン](http://blog.monochromegane.com/blog/2014/03/23/struct-implementaion-patterns-in-golang/)
 - [Cloud Design Patterns: Prescriptive Architecture Guidance for Cloud Applications](https://msdn.microsoft.com/en-us/library/dn568099.aspx)
 - [C Design Pattern](https://wirelessr.gitbooks.io/working-life/content/c_design_pattern.html)
+- [Using C++-like associations of structures with functions](https://ece.uwaterloo.ca/~dwharder/icsrts/C/10/)
